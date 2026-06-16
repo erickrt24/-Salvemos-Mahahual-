@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salvemos Mahahual</title>
+    <!-- Tus estilos personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#presentacion" class="nav-btn">Presentación</a></li>
+                <li><a href="#objetivo" class="nav-btn">Nuestro objetivo y ONG</a></li>
+                <li><a href="#carrusel" class="nav-btn">Carrusel de imágenes</a></li>
+                <li><a href="#blog" class="nav-btn">Blog</a></li> <!-- Nuevo botón -->
+                <li><a href="#peticion" class="nav-btn">Firma la petición</a></li>
+                <li><a href="#contacto" class="nav-btn">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Presentación con Marquesina -->
+        <section id="presentacion" class="section hero-fondo">
+            <div class="overlay">
+                <div class="marquee-container">
+                    <h1 class="alerta-titulo">¡SALVEMOS MAHAHUAL! • ¡SALVEMOS MAHAHUAL! • ¡SALVEMOS MAHAHUAL! •</h1>
+                </div>
+                <h2 class="subtitulo-emocional">Royal Caribbean podría cambiar este lugar para siempre</h2>
+                <p class="texto-presentacion">Somos un colectivo ciudadano multidisciplinario conformado por habitantes locales, guías de buceo, científicos, defensores del medio ambiente y miembros de la comunidad de Mahahual...</p>
+            </div>
+        </section>
+
+        <!-- Sección Objetivo con Gráfica -->
+        <section id="objetivo" class="section">
+            <h2>Nuestro Objetivo y ONG</h2>
+            <div class="objetivos-grid">
+                <div class="objetivo-item">
+                    <h3>1. Proteger los arrecifes de coral</h3>
+                    <p>Mahahual forma parte del sistema arrecifal mesoamericano, uno de los más importantes del mundo.</p>
+                </div>
+                <div class="objetivo-item">
+                    <h3>2. Combatir la contaminación y plásticos</h3>
+                    <p>Reducimos residuos mediante campañas de limpieza y educación ambiental.</p>
+                </div>
+                <div class="objetivo-item">
+                    <h3>3. Enfrentar el problema del sargazo</h3>
+                    <p>Buscamos soluciones científicas y sostenibles para el ecosistema.</p>
+                </div>
+            </div>
+            <article class="ong-info">
+                <p>Las ONG como Greenpeace, WWF y Pronatura son fundamentales. Su experiencia permite desarrollar estrategias efectivas.</p>
+                <div style="max-width: 600px; margin: 0 auto; padding: 20px 0;">
+                    <canvas id="graficaAmbiente"></canvas>
+                </div>
+            </article>
+        </section>
+
+        <!-- Sección Carrusel (Cuadrícula Interactiva) -->
+        <section id="carrusel" class="section">
+            <h2>Carrusel de imágenes</h2>
+            <div class="image-grid">
+                <img src="img/imagen1.jpg" alt="Mahahual 1" class="gallery-img">
+                <img src="img/imagen2.jpg" alt="Mahahual 2" class="gallery-img">
+                <img src="img/imagen3.jpg" alt="Mahahual 3" class="gallery-img">
+                <img src="img/imagen4.jpg" alt="Mahahual 4" class="gallery-img">
+                <img src="img/imagen5.jpg" alt="Mahahual 5" class="gallery-img">
+                <img src="img/imagen6.jpg" alt="Mahahual 6" class="gallery-img">
+            </div>
+        </section>
+
+        <!-- NUEVA SECCIÓN: BLOG DE IDEAS (Grid con Zoom y Clic) -->
+        <section id="blog" class="section">
+            <h2>¡Nuestro espacio de ideas!</h2>
+            <p class="subtitulo-emocional">Entradas colaborativas para la concientización ambiental</p>
+            
+            <div class="blog-grid">
+                <!-- Idea 1 -->
+                <article class="blog-card" data-idea-id="1">
+                    <img src="img/entrada1.jpg" alt="Idea 1" class="blog-card-img">
+                    <div class="blog-badge">Ecosistemas</div>
+                    <div class="blog-card-content">
+                        <h3>Turismo masivo en arrecifes</h3>
+                        <p>Analizamos cómo el desarrollo de muelles altera las corrientes y destruye el coral...</p>
+                        <span class="blog-date">Junio 2026</span>
+                    </div>
+                </article>
+
+                <!-- Idea 2 -->
+                <article class="blog-card" data-idea-id="2">
+                    <img src="img/entrada2.jpg" alt="Idea 2" class="blog-card-img">
+                    <div class="blog-badge">Comunidad</div>
+                    <div class="blog-card-content">
+                        <h3>Alternativas sustentables locales</h3>
+                        <p>Descubre los proyectos de ecoturismo y pequeñas acciones que protegen la economía...</p>
+                        <span class="blog-date">Junio 2026</span>
+                    </div>
+                </article>
+
+                <!-- Idea 3 -->
+                <article class="blog-card" data-idea-id="3">
+                    <img src="img/entrada3.jpg" alt="Idea 3" class="blog-card-img">
+                    <div class="blog-badge">Acción Ciudadana</div>
+                    <div class="blog-card-content">
+                        <h3>Peticiones digitales funcionales</h3>
+                        <p>Conoce cómo las firmas digitales abren canales legales para proteger áreas naturales...</p>
+                        <span class="blog-date">Junio 2026</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección Petición -->
+        <section id="peticion" class="section">
+            <a href="https://www.change.org/p/claudiashein-salvemos-mahahual-detengamos-el-proyecto-destructivo-de-royal-caribbean" target="_blank" class="peticion-btn">Firma la petición</a>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="section">
+            <h2>Contacto</h2>
+            <p>Contáctenos o Encuentra más información en:</p>
+            <p><strong>TikTok:</strong> @salvemos.mahahual1</p>
+            <p><strong>Instagram:</strong> @salvemos_mahahual</p>
+        </section>
+    </main>
+
+    <!-- VENTANA EMERGENTE (MODAL) PARA DETALLES DEL BLOG -->
+    <div id="blog-modal" class="blog-modal">
+        <div class="blog-modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-badge" class="blog-badge modal-badge"></div>
+            <img id="modal-img" src="" alt="Detalle" class="modal-main-img">
+            <h3 id="modal-title"></h3>
+            <p id="modal-date" class="blog-date"></p>
+            <div id="modal-text" class="modal-full-text">
+                <!-- Aquí se inyectará el texto largo desde JS -->
+            </div>
+            <a href="#" class="modal-action-btn">Leer entrada completa</a>
+        </div>
+    </div>
+
+    <!-- MODAL PARA VER IMAGEN DEL CARRUSEL GRANDE -->
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="img-modal">
+    </div>
+
+    <!-- Scripts al final: Primero Chart.js, luego tu código personalizado -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
